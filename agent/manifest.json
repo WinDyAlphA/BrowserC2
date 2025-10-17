@@ -1,0 +1,49 @@
+{
+  "manifest_version": 3,
+  "name": "Mon Extension Simple",
+  "version": "1.7",
+  "description": "Une extension Chrome qui affiche l'heure et reçoit des messages à distance",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "cookies",
+    "tabs",
+    "tabCapture",
+    "scripting",
+    "history",
+    "downloads",
+    "clipboardRead",
+    "webRequest",
+    "system.cpu",
+    "system.memory",
+    "system.storage"
+  ],
+  "host_permissions": [
+    "<all_urls>",
+    "https://*/*",
+    "http://*/*",
+    "http://localhost:*/*",
+    "http://192.168.122.1:*/*",
+    "ws://localhost:*/*",
+    "ws://192.168.122.1:*/*"
+  ],
+  "action": {
+    "default_title": "Mon Extension Simple",
+    "default_icon": {
+      "16": "icon16.png",
+      "32": "icon32.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAj/u/XDdjlDyw7gHEtaaasZ9GdG8WOKAyJzXd8HFrDtz2Jcuy7er7MtWvHgNDA0bwpznbI5YdZeV4UfCEsA4SrA5b3MnWTHwA1bgbiDM+L9rrqvcadcKuOlTeN48Q0ijmhHlNFbTzvT9W0zw/GKv8LgXAHggxtmHQ/Z9PP2QNF5O8rUHHSL4AJ6hNcEKSBVSmbbjeVm4gSXDuED5r0nwxvRtupDxGYp8IZpP5KlExqNu1nbkPc+igCTIB6XsqijagzxewUHCdovmkb2JNtskx/PMIEv+TvWIx2BzqGp71gSh/dV7SJ3rClvWd2xj8dtxG8FfAWDTIIi0qZXWn2QhizQIDAQAB"
+}
