@@ -1,7 +1,7 @@
 Modern C2 via chrome extension
 ================================
 
-Ce projet de commande et controle tourne autour d'une extension Chrome et d'un petit serveur Flask. Le navigateur poll le point de terminaison `/api/messages`, interprete les commandes puis renvoie ses reponses vers le C2. L'idee et la structure generale sont largement inspirees du billet de blog de Synacktiv qui introduit l'extension malveillante « extloader ».
+Ce projet de commande et controle tourne autour d'une extension Chrome et d'un petit serveur Flask. Le navigateur poll le point de terminaison `/api/messages`, interprete les commandes puis renvoie ses reponses vers le C2. L'idee et la structure generale sont largement inspirees du [billet de blog de Synacktiv](https://www.synacktiv.com/en/publications/the-phantom-extension-backdooring-chrome-through-uncharted-pathways) qui introduit l'extension malveillante « extloader ».
 
 ## Capacites cote navigateur
 - Collecte d'etat et de contexte: `url`, `title`, `tabs`, `system`, `geo`.
