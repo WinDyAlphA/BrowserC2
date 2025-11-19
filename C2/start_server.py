@@ -11,12 +11,10 @@ import signal
 import os
 
 def signal_handler(sig, frame):
-    """Gestionnaire pour l'arrêt propre du serveur"""
     print('\nArrêt du serveur...')
     sys.exit(0)
 
 def start_server():
-    """Démarre le serveur avec redémarrage automatique"""
     signal.signal(signal.SIGINT, signal_handler)
     signal.signal(signal.SIGTERM, signal_handler)
     
